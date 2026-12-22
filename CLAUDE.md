@@ -133,7 +133,7 @@ Tuneline/
     ISSUE_TEMPLATE/         Issue-Formulare (Bug, Feature, Frage); leere Issues aus, Sicherheit privat melden
     pull_request_template.md  PR-Vorlage (Pflicht, siehe unten)
     scripts/check-pr-description.mjs  prüft die PR-Beschreibung gegen die Vorlage
-    workflows/              ci.yml, pr-description.yml, osv-scan*.yml
+    workflows/              ci.yml, pr-description.yml
 
   Dockerfile                Multi-stage: baut client + server, served von Express
   docker-compose.yml        Lokales Dev mit Docker (optional)
